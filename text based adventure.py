@@ -85,8 +85,5 @@ while runtime == 1:
           else:
               print("please pick forwards or backwards")
     if choice1 = 1:
-        print("you go forwards towards the door and open it, There you find another room but with a mirror")
-        print("
-              
-    
-    
+        print("you go forwards towards the door and open it, There you find yourself in another room but with a mirror")
+        print("is also in there 
