@@ -1,6 +1,17 @@
+
+# shout out to b001 for making a video explaing classes :D 
+class Potato:
+    def __init__(self, health):
+        self.health = health
+# ^ this is subject to change and also i low-key will need to learn more about classes  ^
+testc = Potato(100)
 runtime = 1
-dev = 0
+dev = 1
 import time
+if dev == 1:
+    print(testc.health) # lets fucking go :D :D so now i know how classes work
+else:
+    print("")
 print("---------------------------------------------askreddit4name----------------------------------------------------");time.sleep(0.33)
 print("---------------------------------------------------------------------------------------------------------------");time.sleep(0.33)
 print("------------------------------------------------presents-------------------------------------------------------");time.sleep(0.33)
@@ -59,9 +70,9 @@ while runtime == 1:
     print("hello welcome to tbag "+ cname + " i hope you enjoy this game :D ");time.sleep(5)
     print(" ")
     controls = input("do you want to know the commands, if so say yes ")
-    if controls == "yes" or "Yes":
-        print("yay okay so here are the commands"
-        print(""):time.sleep(0.5)
+    if controls == "yes":
+        print("yay okay so here are the commands")
+        print("");time.sleep(0.5)
         print("first to select a thing type select then the thing")
         print("for example ''select mirror''")
         print("");time.sleep(1)
@@ -75,15 +86,16 @@ while runtime == 1:
     choice1 = 0
     doorcn1 = 0
     while doorcn1 == 0:
-          doorc1 = input(" do you want to go through forwards or backwards ")
-          if doorc1 == "forwards":
-              doorcn1 += 1
-              choice1 = 1
-          elif doorc1 == "backwards":
-              doorcn1 += 1
-              choice1 = 2
-          else:
-              print("please pick forwards or backwards")
-    if choice1 = 1:
+        
+        doorc1 = input(" do you want to go through forwards or backwards ")
+        if doorc1 == "forwards":
+            doorcn1 += 1
+            choice1 = 1
+        elif doorc1 == "backwards":
+            doorcn1 += 1
+            choice1 = 2
+        else:
+            print("please pick forwards or backwards")
+    if choice1 == 1:
         print("you go forwards towards the door and open it, There you find yourself in another room but with a mirror")
-        print("is also in there 
+        print("is also in there")
